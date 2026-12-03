@@ -1,0 +1,1901 @@
+{
+    "methodology": "ipv6s-2",
+    "dedupe_unit": "network_per_utc_day",
+    "generated_at": "2026-12-03T10:27:36Z",
+    "window": {
+        "from": "2026-11-01 00:00:00",
+        "to": "2026-12-01 00:00:00",
+        "days": 30,
+        "prev_from": "2026-10-01 00:00:00"
+    },
+    "thresholds": {
+        "limited": 30,
+        "sufficient": 100,
+        "rank": 300
+    },
+    "headline": {
+        "n": 6699,
+        "k": 4942,
+        "rate": 73.8,
+        "ci": [
+            72.7,
+            74.8
+        ],
+        "level": "rank",
+        "prev": {
+            "n": 12899,
+            "k": 9127,
+            "rate": 70.8,
+            "ci": [
+                70,
+                71.5
+            ],
+            "level": "rank"
+        },
+        "delta": 3,
+        "delta_sig": true,
+        "preferred": {
+            "n": 4508,
+            "k": 3659,
+            "rate": 81.2,
+            "ci": [
+                80,
+                82.3
+            ],
+            "level": "rank"
+        },
+        "provinces_with_rate": 24
+    },
+    "composition": {
+        "n": 6699,
+        "dual": 73.1,
+        "v6only": 0.7,
+        "v4only": 26.2,
+        "none": 0
+    },
+    "totals": {
+        "eligible": 7900,
+        "known": 7900,
+        "cloud": 897,
+        "fill": 2682,
+        "mainland_unknown_province": 1733
+    },
+    "regions": {
+        "HK": {
+            "n": 75,
+            "k": 37,
+            "rate": 49.3,
+            "ci": [
+                38.3,
+                60.4
+            ],
+            "level": "limited",
+            "top_networks": {
+                "HKT Limited": 26,
+                "Hong Kong Broadband Network Ltd.": 10,
+                "HGC Global Communications Limited": 4
+            }
+        },
+        "MO": {
+            "n": 4,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "top_networks": {
+                "Companhia de Telecomunicacoes de Macau SARL": 3,
+                "CHINA TELECOM (MACAU) COMPANY LIMITED": 1
+            }
+        },
+        "TW": {
+            "n": 40,
+            "k": 16,
+            "rate": 40,
+            "ci": [
+                26.3,
+                55.4
+            ],
+            "level": "limited",
+            "top_networks": {
+                "Data Communication Business Group": 32,
+                "Pittqiao Network Information Co.,Ltd.": 2,
+                "GLOBAL COMMUNICATION NETWORK LIMITED": 2
+            }
+        }
+    },
+    "provinces": {
+        "110000": {
+            "n": 182,
+            "k": 112,
+            "rate": 61.5,
+            "ci": [
+                54.3,
+                68.3
+            ],
+            "level": "sufficient",
+            "fill_share": 9,
+            "top_carriers": {
+                "unicom": 70,
+                "mobile": 60,
+                "other": 36
+            },
+            "delta": -3.1,
+            "delta_sig": false
+        },
+        "120000": {
+            "n": 88,
+            "k": 65,
+            "rate": 73.9,
+            "ci": [
+                63.8,
+                81.9
+            ],
+            "level": "limited",
+            "fill_share": 66,
+            "top_carriers": {
+                "mobile": 50,
+                "unicom": 25,
+                "cernet": 10
+            },
+            "delta": null
+        },
+        "130000": {
+            "n": 218,
+            "k": 58,
+            "rate": 26.6,
+            "ci": [
+                21.2,
+                32.8
+            ],
+            "level": "sufficient",
+            "fill_share": 87,
+            "top_carriers": {
+                "telecom": 110,
+                "mobile": 57,
+                "unicom": 51
+            },
+            "delta": -8.3,
+            "delta_sig": true
+        },
+        "140000": {
+            "n": 255,
+            "k": 222,
+            "rate": 87.1,
+            "ci": [
+                82.4,
+                90.6
+            ],
+            "level": "sufficient",
+            "fill_share": 97,
+            "top_carriers": {
+                "unicom": 206,
+                "mobile": 33,
+                "telecom": 16
+            },
+            "delta": 13.3,
+            "delta_sig": true
+        },
+        "150000": {
+            "n": 28,
+            "k": 17,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 96,
+            "top_carriers": {
+                "telecom": 16,
+                "mobile": 8,
+                "unicom": 4
+            },
+            "delta": null
+        },
+        "210000": {
+            "n": 102,
+            "k": 73,
+            "rate": 71.6,
+            "ci": [
+                62.2,
+                79.4
+            ],
+            "level": "sufficient",
+            "fill_share": 82,
+            "top_carriers": {
+                "mobile": 46,
+                "unicom": 33,
+                "cernet": 12
+            },
+            "delta": 12.6,
+            "delta_sig": true
+        },
+        "220000": {
+            "n": 32,
+            "k": 23,
+            "rate": 71.9,
+            "ci": [
+                54.6,
+                84.4
+            ],
+            "level": "limited",
+            "fill_share": 97,
+            "top_carriers": {
+                "mobile": 24,
+                "unicom": 6,
+                "telecom": 2
+            },
+            "delta": null
+        },
+        "230000": {
+            "n": 81,
+            "k": 47,
+            "rate": 58,
+            "ci": [
+                47.2,
+                68.2
+            ],
+            "level": "limited",
+            "fill_share": 80,
+            "top_carriers": {
+                "mobile": 43,
+                "unicom": 20,
+                "telecom": 18
+            },
+            "delta": null
+        },
+        "310000": {
+            "n": 218,
+            "k": 166,
+            "rate": 76.1,
+            "ci": [
+                70.1,
+                81.3
+            ],
+            "level": "sufficient",
+            "fill_share": 7,
+            "top_carriers": {
+                "telecom": 115,
+                "mobile": 68,
+                "unicom": 30
+            },
+            "delta": 9.1,
+            "delta_sig": true
+        },
+        "320000": {
+            "n": 377,
+            "k": 247,
+            "rate": 65.5,
+            "ci": [
+                60.6,
+                70.1
+            ],
+            "level": "rank",
+            "fill_share": 34,
+            "top_carriers": {
+                "mobile": 209,
+                "telecom": 115,
+                "unicom": 52
+            },
+            "delta": -0.4,
+            "delta_sig": false
+        },
+        "330000": {
+            "n": 319,
+            "k": 204,
+            "rate": 63.9,
+            "ci": [
+                58.5,
+                69
+            ],
+            "level": "rank",
+            "fill_share": 28,
+            "top_carriers": {
+                "telecom": 149,
+                "mobile": 137,
+                "unicom": 30
+            },
+            "delta": 1.2,
+            "delta_sig": false
+        },
+        "340000": {
+            "n": 80,
+            "k": 35,
+            "rate": 43.8,
+            "ci": [
+                33.4,
+                54.7
+            ],
+            "level": "limited",
+            "fill_share": 70,
+            "top_carriers": {
+                "telecom": 34,
+                "mobile": 31,
+                "unicom": 11
+            },
+            "delta": null
+        },
+        "350000": {
+            "n": 107,
+            "k": 60,
+            "rate": 56.1,
+            "ci": [
+                46.6,
+                65.1
+            ],
+            "level": "sufficient",
+            "fill_share": 49,
+            "top_carriers": {
+                "mobile": 55,
+                "telecom": 36,
+                "unicom": 16
+            },
+            "delta": 19.1,
+            "delta_sig": true
+        },
+        "360000": {
+            "n": 90,
+            "k": 39,
+            "rate": 43.3,
+            "ci": [
+                33.6,
+                53.6
+            ],
+            "level": "limited",
+            "fill_share": 79,
+            "top_carriers": {
+                "telecom": 44,
+                "mobile": 37,
+                "unicom": 9
+            },
+            "delta": null
+        },
+        "370000": {
+            "n": 296,
+            "k": 210,
+            "rate": 70.9,
+            "ci": [
+                65.5,
+                75.8
+            ],
+            "level": "sufficient",
+            "fill_share": 23,
+            "top_carriers": {
+                "mobile": 135,
+                "unicom": 132,
+                "telecom": 26
+            },
+            "delta": 5.4,
+            "delta_sig": false
+        },
+        "410000": {
+            "n": 213,
+            "k": 154,
+            "rate": 72.3,
+            "ci": [
+                65.9,
+                77.9
+            ],
+            "level": "sufficient",
+            "fill_share": 84,
+            "top_carriers": {
+                "mobile": 140,
+                "unicom": 51,
+                "telecom": 22
+            },
+            "delta": 8.2,
+            "delta_sig": true
+        },
+        "420000": {
+            "n": 205,
+            "k": 126,
+            "rate": 61.5,
+            "ci": [
+                54.6,
+                67.9
+            ],
+            "level": "sufficient",
+            "fill_share": 30,
+            "top_carriers": {
+                "mobile": 95,
+                "telecom": 87,
+                "unicom": 16
+            },
+            "delta": 4.4,
+            "delta_sig": false
+        },
+        "430000": {
+            "n": 184,
+            "k": 113,
+            "rate": 61.4,
+            "ci": [
+                54.2,
+                68.1
+            ],
+            "level": "sufficient",
+            "fill_share": 72,
+            "top_carriers": {
+                "mobile": 119,
+                "telecom": 53,
+                "unicom": 12
+            },
+            "delta": 5.2,
+            "delta_sig": false
+        },
+        "440000": {
+            "n": 1262,
+            "k": 957,
+            "rate": 75.8,
+            "ci": [
+                73.4,
+                78.1
+            ],
+            "level": "rank",
+            "fill_share": 59,
+            "top_carriers": {
+                "mobile": 876,
+                "telecom": 261,
+                "unicom": 115
+            },
+            "delta": 2,
+            "delta_sig": false
+        },
+        "450000": {
+            "n": 108,
+            "k": 52,
+            "rate": 48.1,
+            "ci": [
+                39,
+                57.5
+            ],
+            "level": "sufficient",
+            "fill_share": 74,
+            "top_carriers": {
+                "telecom": 48,
+                "mobile": 39,
+                "unicom": 15
+            },
+            "delta": 8.6,
+            "delta_sig": false
+        },
+        "460000": {
+            "n": 26,
+            "k": 9,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 88,
+            "top_carriers": {
+                "telecom": 12,
+                "unicom": 11,
+                "mobile": 3
+            },
+            "delta": null
+        },
+        "500000": {
+            "n": 71,
+            "k": 28,
+            "rate": 39.4,
+            "ci": [
+                28.9,
+                51.1
+            ],
+            "level": "limited",
+            "fill_share": 68,
+            "top_carriers": {
+                "telecom": 27,
+                "mobile": 22,
+                "unicom": 20
+            },
+            "delta": null
+        },
+        "510000": {
+            "n": 241,
+            "k": 157,
+            "rate": 65.1,
+            "ci": [
+                58.9,
+                70.9
+            ],
+            "level": "sufficient",
+            "fill_share": 36,
+            "top_carriers": {
+                "telecom": 124,
+                "mobile": 84,
+                "unicom": 30
+            },
+            "delta": 15.4,
+            "delta_sig": true
+        },
+        "520000": {
+            "n": 18,
+            "k": 8,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 83,
+            "top_carriers": {
+                "mobile": 8,
+                "telecom": 7,
+                "unicom": 2
+            },
+            "delta": null
+        },
+        "530000": {
+            "n": 39,
+            "k": 6,
+            "rate": 15.4,
+            "ci": [
+                7.2,
+                29.7
+            ],
+            "level": "limited",
+            "fill_share": 92,
+            "top_carriers": {
+                "telecom": 25,
+                "mobile": 12,
+                "unicom": 2
+            },
+            "delta": null
+        },
+        "540000": {
+            "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 100,
+            "top_carriers": {
+                "telecom": 2
+            },
+            "delta": null
+        },
+        "610000": {
+            "n": 72,
+            "k": 31,
+            "rate": 43.1,
+            "ci": [
+                32.3,
+                54.6
+            ],
+            "level": "limited",
+            "fill_share": 43,
+            "top_carriers": {
+                "telecom": 44,
+                "mobile": 15,
+                "unicom": 13
+            },
+            "delta": null
+        },
+        "620000": {
+            "n": 11,
+            "k": 4,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 64,
+            "top_carriers": {
+                "telecom": 8,
+                "mobile": 3
+            },
+            "delta": null
+        },
+        "640000": {
+            "n": 6,
+            "k": 2,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "fill_share": 100,
+            "top_carriers": {
+                "telecom": 3,
+                "mobile": 3
+            },
+            "delta": null
+        },
+        "650000": {
+            "n": 35,
+            "k": 12,
+            "rate": 34.3,
+            "ci": [
+                20.8,
+                50.8
+            ],
+            "level": "limited",
+            "fill_share": 97,
+            "top_carriers": {
+                "mobile": 17,
+                "telecom": 15,
+                "unicom": 3
+            },
+            "delta": null
+        }
+    },
+    "carriers": {
+        "telecom": {
+            "n": 2516,
+            "k": 1763,
+            "rate": 70.1,
+            "ci": [
+                68.3,
+                71.8
+            ],
+            "level": "rank",
+            "preferred": {
+                "n": 1715,
+                "k": 1434,
+                "rate": 83.6,
+                "ci": [
+                    81.8,
+                    85.3
+                ],
+                "level": "rank"
+            },
+            "asns": [
+                {
+                    "asn": 4134,
+                    "org": "Chinanet",
+                    "n": 2230,
+                    "k": 1579,
+                    "rate": 70.8,
+                    "ci": [
+                        68.9,
+                        72.7
+                    ],
+                    "level": "rank"
+                },
+                {
+                    "asn": 4812,
+                    "org": "China Telecom (Group)",
+                    "n": 70,
+                    "k": 43,
+                    "rate": 61.4,
+                    "ci": [
+                        49.7,
+                        72
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 134774,
+                    "org": "CHINANET Guangdong province Shenzhen MAN network",
+                    "n": 45,
+                    "k": 45,
+                    "rate": 100,
+                    "ci": [
+                        92.1,
+                        100
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 137266,
+                    "org": "CHINATELECOM Hubei province Wuhan 5G network",
+                    "n": 41,
+                    "k": 15,
+                    "rate": 36.6,
+                    "ci": [
+                        23.6,
+                        51.9
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 140292,
+                    "org": "CHINATELECOM Jiangsu province Suzhou 5G network",
+                    "n": 18,
+                    "k": 10,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 134772,
+                    "org": "CHINANET Guangdong province Dongguan MAN network",
+                    "n": 12,
+                    "k": 12,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                }
+            ],
+            "asn_count": 34,
+            "delta": 3.3,
+            "delta_sig": true
+        },
+        "mobile": {
+            "n": 2523,
+            "k": 1911,
+            "rate": 75.7,
+            "ci": [
+                74,
+                77.4
+            ],
+            "level": "rank",
+            "preferred": {
+                "n": 1831,
+                "k": 1436,
+                "rate": 78.4,
+                "ci": [
+                    76.5,
+                    80.3
+                ],
+                "level": "rank"
+            },
+            "asns": [
+                {
+                    "asn": 9808,
+                    "org": "China Mobile Communications Group Co., Ltd.",
+                    "n": 1188,
+                    "k": 892,
+                    "rate": 75.1,
+                    "ci": [
+                        72.5,
+                        77.5
+                    ],
+                    "level": "rank"
+                },
+                {
+                    "asn": 56046,
+                    "org": "China Mobile communications corporation",
+                    "n": 217,
+                    "k": 165,
+                    "rate": 76,
+                    "ci": [
+                        69.9,
+                        81.2
+                    ],
+                    "level": "sufficient"
+                },
+                {
+                    "asn": 56041,
+                    "org": "China Mobile communications corporation",
+                    "n": 161,
+                    "k": 122,
+                    "rate": 75.8,
+                    "ci": [
+                        68.6,
+                        81.7
+                    ],
+                    "level": "sufficient"
+                },
+                {
+                    "asn": 24445,
+                    "org": "Henan Mobile Communications Co.,Ltd",
+                    "n": 145,
+                    "k": 113,
+                    "rate": 77.9,
+                    "ci": [
+                        70.5,
+                        83.9
+                    ],
+                    "level": "sufficient"
+                },
+                {
+                    "asn": 24444,
+                    "org": "Shandong Mobile Communication Company Limited",
+                    "n": 135,
+                    "k": 99,
+                    "rate": 73.3,
+                    "ci": [
+                        65.3,
+                        80.1
+                    ],
+                    "level": "sufficient"
+                },
+                {
+                    "asn": 56047,
+                    "org": "China Mobile communications corporation",
+                    "n": 123,
+                    "k": 101,
+                    "rate": 82.1,
+                    "ci": [
+                        74.4,
+                        87.9
+                    ],
+                    "level": "sufficient"
+                }
+            ],
+            "asn_count": 16,
+            "delta": 1.8,
+            "delta_sig": false
+        },
+        "unicom": {
+            "n": 1505,
+            "k": 1181,
+            "rate": 78.5,
+            "ci": [
+                76.3,
+                80.5
+            ],
+            "level": "rank",
+            "preferred": {
+                "n": 878,
+                "k": 729,
+                "rate": 83,
+                "ci": [
+                    80.4,
+                    85.4
+                ],
+                "level": "rank"
+            },
+            "asns": [
+                {
+                    "asn": 4837,
+                    "org": "CHINA UNICOM China169 Backbone",
+                    "n": 1190,
+                    "k": 929,
+                    "rate": 78.1,
+                    "ci": [
+                        75.6,
+                        80.3
+                    ],
+                    "level": "rank"
+                },
+                {
+                    "asn": 17816,
+                    "org": "China Unicom IP network China169 Guangdong province",
+                    "n": 97,
+                    "k": 83,
+                    "rate": 85.6,
+                    "ci": [
+                        77.2,
+                        91.2
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 4808,
+                    "org": "China Unicom Beijing Province Network",
+                    "n": 70,
+                    "k": 51,
+                    "rate": 72.9,
+                    "ci": [
+                        61.5,
+                        81.9
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 17622,
+                    "org": "China Unicom Guangzhou network",
+                    "n": 52,
+                    "k": 46,
+                    "rate": 88.5,
+                    "ci": [
+                        77,
+                        94.6
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 17621,
+                    "org": "China Unicom Shanghai network",
+                    "n": 37,
+                    "k": 28,
+                    "rate": 75.7,
+                    "ci": [
+                        59.9,
+                        86.6
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 17623,
+                    "org": "China Unicom Shenzen network",
+                    "n": 24,
+                    "k": 19,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                }
+            ],
+            "asn_count": 12,
+            "delta": 5.4,
+            "delta_sig": true
+        },
+        "cbn": {
+            "n": 0,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient",
+            "preferred": {
+                "n": 0,
+                "k": 0,
+                "rate": null,
+                "ci": null,
+                "level": "insufficient"
+            },
+            "asns": [],
+            "asn_count": 0,
+            "delta": null,
+            "delta_sig": false
+        },
+        "cernet": {
+            "n": 102,
+            "k": 70,
+            "rate": 68.6,
+            "ci": [
+                59.1,
+                76.8
+            ],
+            "level": "sufficient",
+            "preferred": {
+                "n": 69,
+                "k": 49,
+                "rate": 71,
+                "ci": [
+                    59.4,
+                    80.4
+                ],
+                "level": "limited"
+            },
+            "asns": [
+                {
+                    "asn": 4538,
+                    "org": "China Education and Research Network Center",
+                    "n": 53,
+                    "k": 22,
+                    "rate": 41.5,
+                    "ci": [
+                        29.3,
+                        54.9
+                    ],
+                    "level": "limited"
+                },
+                {
+                    "asn": 24349,
+                    "org": "CERNET2 IX at Peking University",
+                    "n": 10,
+                    "k": 10,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 138393,
+                    "org": "CERNET2 regional IX at Guangxi University",
+                    "n": 6,
+                    "k": 6,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 24357,
+                    "org": "CERNET2 IX at South China University of Technology",
+                    "n": 4,
+                    "k": 4,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 24358,
+                    "org": "CERNET2 IX at Huazhong University of Science and Technology",
+                    "n": 3,
+                    "k": 3,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 24361,
+                    "org": "CERNET2 IX at Southeast University",
+                    "n": 3,
+                    "k": 3,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                }
+            ],
+            "asn_count": 20,
+            "delta": -6.5,
+            "delta_sig": false
+        },
+        "other": {
+            "n": 53,
+            "k": 17,
+            "rate": 32.1,
+            "ci": [
+                21.1,
+                45.5
+            ],
+            "level": "limited",
+            "preferred": {
+                "n": 15,
+                "k": 11,
+                "rate": null,
+                "ci": null,
+                "level": "insufficient"
+            },
+            "asns": [
+                {
+                    "asn": 4847,
+                    "org": "China Networks Inter-Exchange",
+                    "n": 23,
+                    "k": 8,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 55960,
+                    "org": "Beijing Guanghuan Xinwang Digital",
+                    "n": 15,
+                    "k": 0,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 134419,
+                    "org": "Beihai",
+                    "n": 7,
+                    "k": 2,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 137691,
+                    "org": "Heilongjiang Province, P.R.China.",
+                    "n": 3,
+                    "k": 3,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 45576,
+                    "org": "Tsinghua University",
+                    "n": 2,
+                    "k": 2,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                },
+                {
+                    "asn": 24139,
+                    "org": "Huashu media&Network Limited",
+                    "n": 2,
+                    "k": 1,
+                    "rate": null,
+                    "ci": null,
+                    "level": "insufficient"
+                }
+            ],
+            "asn_count": 7,
+            "delta": null,
+            "delta_sig": false
+        }
+    },
+    "countries": {
+        "CN": {
+            "n": 6699,
+            "k": 4942,
+            "rate": 73.8,
+            "ci": [
+                72.7,
+                74.8
+            ],
+            "level": "rank"
+        },
+        "HK": {
+            "n": 75,
+            "k": 37,
+            "rate": 49.3,
+            "ci": [
+                38.3,
+                60.4
+            ],
+            "level": "limited"
+        },
+        "US": {
+            "n": 61,
+            "k": 33,
+            "rate": 54.1,
+            "ci": [
+                41.7,
+                66
+            ],
+            "level": "limited"
+        },
+        "TW": {
+            "n": 40,
+            "k": 16,
+            "rate": 40,
+            "ci": [
+                26.3,
+                55.4
+            ],
+            "level": "limited"
+        },
+        "JP": {
+            "n": 23,
+            "k": 10,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "IT": {
+            "n": 15,
+            "k": 8,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "BR": {
+            "n": 11,
+            "k": 4,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "SG": {
+            "n": 11,
+            "k": 10,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "GB": {
+            "n": 10,
+            "k": 7,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "AU": {
+            "n": 5,
+            "k": 3,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "MO": {
+            "n": 4,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "PH": {
+            "n": 4,
+            "k": 2,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "FR": {
+            "n": 3,
+            "k": 2,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "MY": {
+            "n": 3,
+            "k": 2,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "NL": {
+            "n": 3,
+            "k": 3,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "AR": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "CA": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "DE": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "ID": {
+            "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "IN": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "MX": {
+            "n": 2,
+            "k": 2,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "OM": {
+            "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "PL": {
+            "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "TH": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "TZ": {
+            "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "CI": {
+            "n": 1,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "DK": {
+            "n": 1,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "EG": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "HN": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "IE": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "JO": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "KR": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "NO": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "NP": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "PE": {
+            "n": 1,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "PK": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "RU": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "TN": {
+            "n": 1,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "TR": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "UA": {
+            "n": 1,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        }
+    },
+    "proxy": {
+        "n": 897,
+        "k": 583,
+        "rate": 65,
+        "ci": [
+            61.8,
+            68
+        ],
+        "level": "rank",
+        "share": 11.4,
+        "top_orgs": {
+            "Amazon.com, Inc.": 161,
+            "IT7 Networks Inc": 60,
+            "Cloudflare, Inc.": 48,
+            "FDCservers.net": 44,
+            "Akari Networks": 35,
+            "IKUUU NETWORK LTD": 34,
+            "DMIT Cloud Services": 31,
+            "Tencent Building, Kejizhongyi Avenue": 28
+        },
+        "top_egress": {
+            "US": 291,
+            "JP": 209,
+            "HK": 154,
+            "SG": 115,
+            "CN": 52,
+            "TW": 28
+        }
+    },
+    "trend": [],
+    "cleaned": {
+        "from": "2026-08-07",
+        "to": "2026-08-14"
+    },
+    "apnic": {
+        "source": "APNIC Labs IPv6 Capability Metrics",
+        "url": "https://stats.labs.apnic.net/ipv6/",
+        "window": "30-day average",
+        "data_date": "2026-11-29",
+        "fetched_at": "2026-12-01T03:50:01Z",
+        "world": {
+            "capable": 42.09,
+            "preferred": 38.71,
+            "samples": 980621746
+        },
+        "asia": {
+            "capable": 46.24,
+            "preferred": 42.11,
+            "samples": 557598848
+        },
+        "east_asia": {
+            "capable": 38.51,
+            "preferred": 31.16,
+            "samples": 224476080
+        },
+        "countries": {
+            "AF": {
+                "capable": 10.96,
+                "preferred": 10.59,
+                "samples": 582132
+            },
+            "AR": {
+                "capable": 34.42,
+                "preferred": 32.26,
+                "samples": 13414664
+            },
+            "AT": {
+                "capable": 43.58,
+                "preferred": 42.57,
+                "samples": 2230773
+            },
+            "AU": {
+                "capable": 50.94,
+                "preferred": 46.44,
+                "samples": 6231161
+            },
+            "AX": {
+                "capable": 72.4,
+                "preferred": 71.66,
+                "samples": 15408
+            },
+            "BD": {
+                "capable": 18.02,
+                "preferred": 17.88,
+                "samples": 10998444
+            },
+            "BE": {
+                "capable": 71.32,
+                "preferred": 70.09,
+                "samples": 3595081
+            },
+            "BG": {
+                "capable": 23.56,
+                "preferred": 22.9,
+                "samples": 2377065
+            },
+            "BM": {
+                "capable": 18.61,
+                "preferred": 18.09,
+                "samples": 46965
+            },
+            "BN": {
+                "capable": 0.16,
+                "preferred": 0.14,
+                "samples": 204941
+            },
+            "BO": {
+                "capable": 44,
+                "preferred": 43.69,
+                "samples": 2467624
+            },
+            "BR": {
+                "capable": 61.25,
+                "preferred": 58.78,
+                "samples": 39479013
+            },
+            "BT": {
+                "capable": 39.61,
+                "preferred": 38.93,
+                "samples": 117471
+            },
+            "BY": {
+                "capable": 15.22,
+                "preferred": 14.59,
+                "samples": 3101562
+            },
+            "CA": {
+                "capable": 48.26,
+                "preferred": 43.02,
+                "samples": 14994117
+            },
+            "CH": {
+                "capable": 48.17,
+                "preferred": 47.31,
+                "samples": 2287066
+            },
+            "CL": {
+                "capable": 22.99,
+                "preferred": 22.25,
+                "samples": 6060157
+            },
+            "CN": {
+                "capable": 34.41,
+                "preferred": 26.36,
+                "samples": 37255615
+            },
+            "CO": {
+                "capable": 21.34,
+                "preferred": 20.58,
+                "samples": 9791122
+            },
+            "CZ": {
+                "capable": 39.11,
+                "preferred": 37.47,
+                "samples": 3444192
+            },
+            "DE": {
+                "capable": 72.94,
+                "preferred": 69.54,
+                "samples": 14314531
+            },
+            "DK": {
+                "capable": 24.63,
+                "preferred": 23.09,
+                "samples": 2671332
+            },
+            "EC": {
+                "capable": 38.19,
+                "preferred": 37.71,
+                "samples": 3309572
+            },
+            "EE": {
+                "capable": 47.1,
+                "preferred": 45.31,
+                "samples": 391777
+            },
+            "FI": {
+                "capable": 51.09,
+                "preferred": 49.69,
+                "samples": 1843694
+            },
+            "FK": {
+                "capable": 75.16,
+                "preferred": 72.55,
+                "samples": 2295
+            },
+            "FO": {
+                "capable": 1.99,
+                "preferred": 1.89,
+                "samples": 30676
+            },
+            "FR": {
+                "capable": 84.65,
+                "preferred": 83.29,
+                "samples": 21818971
+            },
+            "GB": {
+                "capable": 55.43,
+                "preferred": 53.16,
+                "samples": 14363624
+            },
+            "GF": {
+                "capable": 46.22,
+                "preferred": 45.15,
+                "samples": 71258
+            },
+            "GG": {
+                "capable": 0.59,
+                "preferred": 0.56,
+                "samples": 34010
+            },
+            "GL": {
+                "capable": 0.29,
+                "preferred": 0.28,
+                "samples": 45567
+            },
+            "GY": {
+                "capable": 28.43,
+                "preferred": 27.38,
+                "samples": 371788
+            },
+            "HK": {
+                "capable": 6.12,
+                "preferred": 2.07,
+                "samples": 4542810
+            },
+            "HU": {
+                "capable": 56.07,
+                "preferred": 54.29,
+                "samples": 3083434
+            },
+            "ID": {
+                "capable": 30.18,
+                "preferred": 29.07,
+                "samples": 40931423
+            },
+            "IE": {
+                "capable": 43.75,
+                "preferred": 43.05,
+                "samples": 1533427
+            },
+            "IM": {
+                "capable": 26.48,
+                "preferred": 25.98,
+                "samples": 56277
+            },
+            "IN": {
+                "capable": 77.62,
+                "preferred": 74.7,
+                "samples": 125321759
+            },
+            "IR": {
+                "capable": 20.41,
+                "preferred": 19.6,
+                "samples": 89404
+            },
+            "IS": {
+                "capable": 13.06,
+                "preferred": 12.46,
+                "samples": 184221
+            },
+            "JE": {
+                "capable": 0.25,
+                "preferred": 0.25,
+                "samples": 57121
+            },
+            "JP": {
+                "capable": 64.47,
+                "preferred": 59.39,
+                "samples": 101128551
+            },
+            "KH": {
+                "capable": 0.47,
+                "preferred": 0.46,
+                "samples": 1483113
+            },
+            "KR": {
+                "capable": 30.89,
+                "preferred": 27.34,
+                "samples": 15282828
+            },
+            "LA": {
+                "capable": 3.21,
+                "preferred": 3.16,
+                "samples": 718456
+            },
+            "LI": {
+                "capable": 48,
+                "preferred": 47.58,
+                "samples": 13552
+            },
+            "LK": {
+                "capable": 62.23,
+                "preferred": 61.71,
+                "samples": 1484522
+            },
+            "LT": {
+                "capable": 25,
+                "preferred": 23.7,
+                "samples": 841611
+            },
+            "LU": {
+                "capable": 55.79,
+                "preferred": 54.37,
+                "samples": 234549
+            },
+            "LV": {
+                "capable": 34.99,
+                "preferred": 33.8,
+                "samples": 725201
+            },
+            "MC": {
+                "capable": 1.24,
+                "preferred": 0.41,
+                "samples": 17152
+            },
+            "MD": {
+                "capable": 19.28,
+                "preferred": 19.17,
+                "samples": 845156
+            },
+            "MM": {
+                "capable": 8.83,
+                "preferred": 8.72,
+                "samples": 748478
+            },
+            "MN": {
+                "capable": 46.87,
+                "preferred": 45.32,
+                "samples": 944144
+            },
+            "MO": {
+                "capable": 43.26,
+                "preferred": 39.38,
+                "samples": 279998
+            },
+            "MV": {
+                "capable": 16.41,
+                "preferred": 16.26,
+                "samples": 239522
+            },
+            "MY": {
+                "capable": 73.57,
+                "preferred": 72.35,
+                "samples": 9082412
+            },
+            "NL": {
+                "capable": 52.98,
+                "preferred": 51.05,
+                "samples": 5559136
+            },
+            "NO": {
+                "capable": 53.5,
+                "preferred": 50.83,
+                "samples": 2115986
+            },
+            "NP": {
+                "capable": 61.72,
+                "preferred": 60.58,
+                "samples": 2347855
+            },
+            "NZ": {
+                "capable": 33.13,
+                "preferred": 29.79,
+                "samples": 1944947
+            },
+            "PE": {
+                "capable": 34.83,
+                "preferred": 34.41,
+                "samples": 6190188
+            },
+            "PH": {
+                "capable": 21.72,
+                "preferred": 20.56,
+                "samples": 12764738
+            },
+            "PK": {
+                "capable": 23.03,
+                "preferred": 22.45,
+                "samples": 12392852
+            },
+            "PL": {
+                "capable": 19.61,
+                "preferred": 19.08,
+                "samples": 8019306
+            },
+            "PM": {
+                "capable": 0.08,
+                "preferred": 0.08,
+                "samples": 6560
+            },
+            "PY": {
+                "capable": 45.22,
+                "preferred": 43.85,
+                "samples": 1252326
+            },
+            "QM": {
+                "capable": 48.49,
+                "preferred": 47.28,
+                "samples": 23172674
+            },
+            "QO": {
+                "capable": 71.87,
+                "preferred": 70.62,
+                "samples": 38171209
+            },
+            "QP": {
+                "capable": 44.87,
+                "preferred": 41.84,
+                "samples": 6501468
+            },
+            "RO": {
+                "capable": 32.46,
+                "preferred": 32.2,
+                "samples": 4211723
+            },
+            "RU": {
+                "capable": 9.02,
+                "preferred": 6.4,
+                "samples": 51762
+            },
+            "SE": {
+                "capable": 34.02,
+                "preferred": 31.38,
+                "samples": 4693896
+            },
+            "SG": {
+                "capable": 21.87,
+                "preferred": 16.41,
+                "samples": 2545155
+            },
+            "SJ": {
+                "capable": 8.62,
+                "preferred": 8.62,
+                "samples": 174
+            },
+            "SK": {
+                "capable": 13.12,
+                "preferred": 12.81,
+                "samples": 1557737
+            },
+            "SR": {
+                "capable": 56.52,
+                "preferred": 55.49,
+                "samples": 228077
+            },
+            "TH": {
+                "capable": 53.4,
+                "preferred": 51.64,
+                "samples": 11920470
+            },
+            "TL": {
+                "capable": 9.59,
+                "preferred": 9.29,
+                "samples": 87830
+            },
+            "TW": {
+                "capable": 63.19,
+                "preferred": 58.2,
+                "samples": 14550243
+            },
+            "UA": {
+                "capable": 14.29,
+                "preferred": 13.71,
+                "samples": 10002996
+            },
+            "US": {
+                "capable": 67.07,
+                "preferred": 60.17,
+                "samples": 87951353
+            },
+            "UY": {
+                "capable": 61.78,
+                "preferred": 60.7,
+                "samples": 1365508
+            },
+            "VE": {
+                "capable": 10.45,
+                "preferred": 10.31,
+                "samples": 7771230
+            },
+            "VN": {
+                "capable": 65.46,
+                "preferred": 63.38,
+                "samples": 27858844
+            }
+        },
+        "asns": {
+            "4134": {
+                "capable": 29.27,
+                "preferred": 21.72,
+                "samples": 8048372
+            },
+            "9808": {
+                "capable": 35.07,
+                "preferred": 27.28,
+                "samples": 5879556
+            },
+            "4837": {
+                "capable": 32.53,
+                "preferred": 24.61,
+                "samples": 5197916
+            },
+            "4538": {
+                "capable": 31.83,
+                "preferred": 23.42,
+                "samples": 107344
+            },
+            "4812": {
+                "capable": 37.06,
+                "preferred": 26.93,
+                "samples": 1820465
+            },
+            "56046": {
+                "capable": 38.13,
+                "preferred": 29.83,
+                "samples": 1245418
+            },
+            "17816": {
+                "capable": 16.12,
+                "preferred": 11.77,
+                "samples": 277359
+            },
+            "4808": {
+                "capable": 41.74,
+                "preferred": 30.9,
+                "samples": 1617128
+            }
+        }
+    },
+    "report_month": "2026-11",
+    "frozen_at": "2026-12-03T10:27:37Z",
+    "immutable": true,
+    "url_zh": "https://17nas.com/ipv6-report/2026-11/",
+    "url_en": "https://17nas.com/en/ipv6-report/2026-11/",
+    "license": "CC BY 4.0"
+}

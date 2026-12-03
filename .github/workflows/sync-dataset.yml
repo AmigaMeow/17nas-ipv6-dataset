@@ -1,0 +1,122 @@
+name: Sync 17NAS IPv6 Dataset
+
+on:
+  schedule:
+    - cron: '15 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest and completed monthly datasets
+        run: |
+          set -euo pipefail
+          mkdir -p data/latest data/monthly
+
+          curl -fsSL "https://17nas.com/downloads/ipv6-statistics.json" -o data/latest/ipv6-statistics.json
+          curl -fsSL "https://17nas.com/downloads/ipv6-statistics.csv"  -o data/latest/ipv6-statistics.csv
+          curl -fsSL "https://17nas.com/ipv6-statistics-en.md"          -o data/latest/summary-en.md
+          curl -fsSL "https://17nas.com/ipv6-statistics.md"             -o data/latest/summary-zh.md
+
+          python3 - <<'PY'
+          import datetime, os, urllib.request, urllib.error
+
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          y, m = 2026, 9
+          while (y, m) < (today.year, today.month):
+              ym = f"{y:04d}-{m:02d}"
+              d = f"data/monthly/{ym}"
+              os.makedirs(d, exist_ok=True)
+              for ext in ("json", "csv"):
+                  dst = f"{d}/ipv6-report-{ym}.{ext}"
+                  if os.path.exists(dst) and os.path.getsize(dst) > 100:
+                      continue
+                  url = f"https://17nas.com/downloads/ipv6-report-{ym}.{ext}"
+                  try:
+                      req = urllib.request.Request(url, headers={"User-Agent": "17nas-dataset-sync/1.0"})
+                      with urllib.request.urlopen(req, timeout=20) as r:
+                          with open(dst, "wb") as f:
+                              f.write(r.read())
+                      print("Archived:", dst)
+                  except urllib.error.HTTPError as e:
+                      print("Skip", url, e.code)
+              m += 1
+              if m > 12:
+                  y, m = y + 1, 1
+          PY
+
+      - name: Refresh README snapshot & monthly archive index
+        run: |
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+
+          s = json.loads(Path("data/latest/ipv6-statistics.json").read_text(encoding="utf-8"))
+          h = s["headline"]
+          c = s["carriers"]
+          c90 = s.get("carriers_90d", {})
+          ap = s.get("apnic", {})
+          ap_w = ap.get("world", {}).get("capable", "—")
+          ap_cn = ap.get("countries", {}).get("CN", {}).get("capable", "—")
+          ap_dt = ap.get("data_date", "—")
+          gen = s.get("generated_at", "")[:10]
+
+          live_block = f"""<!-- LIVE_STATS_START -->
+          **Latest rolling 30-day snapshot ({gen} UTC):**
+          - **Chinese mainland reachability (access networks):** **{h['rate']}%** (95% Wilson CI {h['ci'][0]}–{h['ci'][1]}%, n={h['n']:,}, daily per-network deduplicated)
+          - **IPv6 preferred when reachable:** **{h['preferred']['rate']}%** (n={h['preferred']['n']:,})
+          - **China ISPs (30d / 90d):**
+            - China Unicom: **{c['unicom']['rate']}%** (30d, n={c['unicom']['n']:,}) / **{c90.get('unicom',{}).get('rate','—')}%** (90d)
+            - China Mobile: **{c['mobile']['rate']}%** (30d, n={c['mobile']['n']:,}) / **{c90.get('mobile',{}).get('rate','—')}%** (90d)
+            - China Telecom: **{c['telecom']['rate']}%** (30d, n={c['telecom']['n']:,}) / **{c90.get('telecom',{}).get('rate','—')}%** (90d)
+            - CERNET (Education): **{c['cernet']['rate']}%** (30d, n={c['cernet']['n']:,}) / **{c90.get('cernet',{}).get('rate','—')}%** (90d)
+          - **APNIC Labs benchmark ({ap_dt}, 30d avg):** Worldwide **{ap_w}%** · China **{ap_cn}%**
+          - **Cloud / proxy / VPN egress (listed separately & excluded):** {s['proxy']['n']:,} samples ({s['proxy']['share']}%)
+          <!-- LIVE_STATS_END -->"""
+          live_block = "\n".join(line[10:] if line.startswith("          ") else line for line in live_block.splitlines())
+
+          rows = []
+          for mdir in sorted(Path("data/monthly").glob("????-??"), reverse=True):
+              ym = mdir.name
+              jf = mdir / f"ipv6-report-{ym}.json"
+              if not jf.exists():
+                  continue
+              rep = json.loads(jf.read_text(encoding="utf-8"))
+              rh = rep["headline"]
+              rc = rep["carriers"]
+              rows.append(
+                  f"| [{ym}](https://17nas.com/en/ipv6-report/{ym}/) | **{rh['rate']}%** | {rh['ci'][0]}–{rh['ci'][1]}% | {rh['n']:,} | {rc['mobile']['rate']}% | {rc['unicom']['rate']}% | {rc['telecom']['rate']}% | [JSON](data/monthly/{ym}/ipv6-report-{ym}.json) · [CSV](data/monthly/{ym}/ipv6-report-{ym}.csv) |"
+              )
+          monthly_block = (
+              "<!-- MONTHLY_TABLE_START -->\n"
+              "| Report Month | CN Mainland | 95% CI | Samples | Mobile | Unicom | Telecom | Files |\n"
+              "| :--- | ---: | :---: | ---: | ---: | ---: | ---: | :--- |\n"
+              + "\n".join(rows)
+              + "\n<!-- MONTHLY_TABLE_END -->"
+          )
+
+          p = Path("README.md")
+          txt = p.read_text(encoding="utf-8")
+          txt = re.sub(r"<!-- LIVE_STATS_START -->.*?<!-- LIVE_STATS_END -->", live_block, txt, flags=re.S)
+          txt = re.sub(r"<!-- MONTHLY_TABLE_START -->.*?<!-- MONTHLY_TABLE_END -->", monthly_block, txt, flags=re.S)
+          p.write_text(txt, encoding="utf-8")
+          PY
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ README.md
+          if git diff --cached --quiet; then
+            echo "No data changes detected."
+            exit 0
+          fi
+          git commit -m "data: sync 17NAS IPv6 statistics ($(date -u +%Y-%m-%d))"
+          git push
