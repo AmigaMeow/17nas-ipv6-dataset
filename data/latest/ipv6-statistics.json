@@ -2,18 +2,18 @@
     "name": "17NAS IPv6 reachability statistics (visitor samples)",
     "url": "https://17nas.com/ipv6-statistics.php",
     "license": "CC BY 4.0",
-    "citation": "17NAS IPv6 网络可达性监测报告（基于 17NAS 访客样本），2026-12-19，https://17nas.com/ipv6-statistics.php",
-    "citation_en": "17NAS IPv6 Reachability Report (17NAS visitor samples), 2026-12-19, https://17nas.com/ipv6-statistics.php?lang=en-US",
+    "citation": "17NAS IPv6 网络可达性监测报告（基于 17NAS 访客样本），2026-12-20，https://17nas.com/ipv6-statistics.php",
+    "citation_en": "17NAS IPv6 Reachability Report (17NAS visitor samples), 2026-12-20, https://17nas.com/ipv6-statistics.php?lang=en-US",
     "methodology": "ipv6s-2",
     "note": "Based on browser tests voluntarily run by 17NAS visitors; not a census of all users. Cloud/proxy/VPN/datacenter egress excluded from country/province/carrier rates. Rates are IPv6 reachability = reachable / (reachable + unreachable); CI = Wilson 95%. Rates published only for n >= 30.",
     "dedupe_unit": "network_per_utc_day",
-    "generated_at": "2026-12-19T08:25:01Z",
+    "generated_at": "2026-12-20T08:25:01Z",
     "window": {
-        "from": "2026-11-19 08:00:00",
-        "to": "2026-12-19 08:00:00",
+        "from": "2026-11-20 08:00:00",
+        "to": "2026-12-20 08:00:00",
         "days": 30,
-        "prev_from": "2026-10-20 08:00:00",
-        "from_90d": "2026-09-20 08:00:00"
+        "prev_from": "2026-10-21 08:00:00",
+        "from_90d": "2026-09-21 08:00:00"
     },
     "thresholds": {
         "limited": 30,
@@ -21,60 +21,60 @@
         "rank": 300
     },
     "headline": {
-        "n": 6551,
-        "k": 4813,
-        "rate": 73.5,
+        "n": 6546,
+        "k": 4801,
+        "rate": 73.3,
         "ci": [
-            72.4,
-            74.5
+            72.3,
+            74.4
         ],
         "level": "rank",
         "prev": {
-            "n": 7461,
-            "k": 5398,
-            "rate": 72.3,
+            "n": 7343,
+            "k": 5321,
+            "rate": 72.5,
             "ci": [
-                71.3,
-                73.4
+                71.4,
+                73.5
             ],
             "level": "rank"
         },
-        "delta": 1.2,
+        "delta": 0.8,
         "delta_sig": false,
         "preferred": {
-            "n": 4493,
-            "k": 3610,
-            "rate": 80.3,
+            "n": 4480,
+            "k": 3607,
+            "rate": 80.5,
             "ci": [
-                79.2,
-                81.5
+                79.3,
+                81.6
             ],
             "level": "rank"
         },
-        "provinces_with_rate": 24
+        "provinces_with_rate": 25
     },
     "composition": {
-        "n": 6551,
-        "dual": 72.9,
+        "n": 6546,
+        "dual": 72.8,
         "v6only": 0.6,
-        "v4only": 26.5,
+        "v4only": 26.7,
         "none": 0
     },
     "totals": {
-        "eligible": 7695,
-        "known": 7695,
-        "cloud": 883,
-        "fill": 2516,
-        "mainland_unknown_province": 938
+        "eligible": 7678,
+        "known": 7678,
+        "cloud": 871,
+        "fill": 2522,
+        "mainland_unknown_province": 890
     },
     "regions": {
         "HK": {
             "n": 62,
-            "k": 31,
-            "rate": 50,
+            "k": 29,
+            "rate": 46.8,
             "ci": [
-                37.9,
-                62.1
+                34.9,
+                59
             ],
             "level": "limited",
             "top_networks": {
@@ -84,27 +84,26 @@
             }
         },
         "MO": {
-            "n": 4,
+            "n": 3,
             "k": 1,
             "rate": null,
             "ci": null,
             "level": "insufficient",
             "top_networks": {
-                "Companhia de Telecomunicacoes de Macau SARL": 3,
-                "CHINA TELECOM (MACAU) COMPANY LIMITED": 1
+                "Companhia de Telecomunicacoes de Macau SARL": 3
             }
         },
         "TW": {
-            "n": 38,
-            "k": 20,
-            "rate": 52.6,
+            "n": 39,
+            "k": 21,
+            "rate": 53.8,
             "ci": [
-                37.3,
-                67.5
+                38.6,
+                68.4
             ],
             "level": "limited",
             "top_networks": {
-                "Data Communication Business Group": 32,
+                "Data Communication Business Group": 33,
                 "Far EastTone Telecommunication Co., Ltd.": 2,
                 "Hoshin Multimedia Center Inc.": 1
             }
@@ -112,324 +111,324 @@
     },
     "provinces": {
         "110000": {
-            "n": 220,
-            "k": 135,
-            "rate": 61.4,
+            "n": 214,
+            "k": 131,
+            "rate": 61.2,
             "ci": [
-                54.8,
-                67.6
+                54.5,
+                67.5
             ],
             "level": "sufficient",
             "fill_share": 8,
             "top_carriers": {
-                "unicom": 90,
-                "mobile": 76,
-                "other": 33
+                "unicom": 88,
+                "mobile": 79,
+                "other": 29
             },
-            "delta": -4.6,
+            "delta": -4.8,
             "delta_sig": false
         },
         "120000": {
-            "n": 74,
+            "n": 73,
             "k": 58,
-            "rate": 78.4,
+            "rate": 79.5,
             "ci": [
-                67.7,
-                86.2
+                68.8,
+                87.1
             ],
             "level": "limited",
-            "fill_share": 68,
+            "fill_share": 67,
             "top_carriers": {
                 "mobile": 50,
                 "unicom": 13,
-                "cernet": 9
+                "cernet": 8
             },
             "delta": null
         },
         "130000": {
-            "n": 251,
-            "k": 98,
-            "rate": 39,
+            "n": 257,
+            "k": 104,
+            "rate": 40.5,
             "ci": [
-                33.2,
-                45.2
+                34.6,
+                46.6
             ],
             "level": "sufficient",
-            "fill_share": 76,
+            "fill_share": 74,
             "top_carriers": {
-                "telecom": 123,
-                "unicom": 77,
+                "telecom": 125,
+                "unicom": 81,
                 "mobile": 51
             },
-            "delta": 11.3,
+            "delta": 12.2,
             "delta_sig": true
         },
         "140000": {
-            "n": 169,
-            "k": 148,
-            "rate": 87.6,
+            "n": 161,
+            "k": 140,
+            "rate": 87,
             "ci": [
-                81.8,
-                91.7
+                80.9,
+                91.3
             ],
             "level": "sufficient",
-            "fill_share": 75,
+            "fill_share": 73,
             "top_carriers": {
-                "unicom": 87,
-                "telecom": 50,
-                "mobile": 31
+                "unicom": 78,
+                "telecom": 52,
+                "mobile": 30
             },
-            "delta": 8.5,
+            "delta": 7.6,
             "delta_sig": true
         },
         "150000": {
-            "n": 24,
-            "k": 16,
+            "n": 21,
+            "k": 13,
             "rate": null,
             "ci": null,
             "level": "insufficient",
-            "fill_share": 79,
+            "fill_share": 76,
             "top_carriers": {
-                "telecom": 12,
-                "unicom": 7,
+                "telecom": 11,
+                "unicom": 5,
                 "mobile": 5
             },
             "delta": null
         },
         "210000": {
             "n": 152,
-            "k": 132,
-            "rate": 86.8,
+            "k": 133,
+            "rate": 87.5,
             "ci": [
-                80.5,
-                91.3
+                81.3,
+                91.8
             ],
             "level": "sufficient",
-            "fill_share": 43,
+            "fill_share": 42,
             "top_carriers": {
                 "unicom": 111,
                 "mobile": 21,
                 "telecom": 15
             },
-            "delta": 16.8,
+            "delta": 17.4,
             "delta_sig": true
         },
         "220000": {
-            "n": 42,
+            "n": 43,
             "k": 32,
-            "rate": 76.2,
+            "rate": 74.4,
             "ci": [
-                61.5,
-                86.5
+                59.8,
+                85.1
             ],
             "level": "limited",
-            "fill_share": 67,
+            "fill_share": 65,
             "top_carriers": {
-                "mobile": 20,
+                "mobile": 19,
                 "unicom": 16,
-                "telecom": 6
+                "telecom": 8
             },
             "delta": null
         },
         "230000": {
-            "n": 94,
+            "n": 93,
             "k": 52,
-            "rate": 55.3,
+            "rate": 55.9,
             "ci": [
-                45.3,
-                65
+                45.8,
+                65.6
             ],
             "level": "limited",
-            "fill_share": 70,
+            "fill_share": 68,
             "top_carriers": {
-                "unicom": 42,
-                "mobile": 39,
+                "unicom": 43,
+                "mobile": 37,
                 "telecom": 12
             },
             "delta": null
         },
         "310000": {
-            "n": 204,
-            "k": 142,
-            "rate": 69.6,
+            "n": 202,
+            "k": 138,
+            "rate": 68.3,
             "ci": [
-                63,
-                75.5
+                61.6,
+                74.3
             ],
             "level": "sufficient",
-            "fill_share": 13,
+            "fill_share": 14,
             "top_carriers": {
-                "telecom": 112,
-                "unicom": 41,
-                "mobile": 40
+                "telecom": 111,
+                "mobile": 40,
+                "unicom": 39
             },
-            "delta": -1.6,
+            "delta": -4.3,
             "delta_sig": false
         },
         "320000": {
-            "n": 559,
-            "k": 403,
-            "rate": 72.1,
+            "n": 561,
+            "k": 401,
+            "rate": 71.5,
             "ci": [
-                68.2,
-                75.7
+                67.6,
+                75.1
             ],
             "level": "rank",
             "fill_share": 28,
             "top_carriers": {
                 "mobile": 266,
-                "telecom": 225,
+                "telecom": 227,
                 "unicom": 64
             },
-            "delta": 7.3,
+            "delta": 6.9,
             "delta_sig": true
         },
         "330000": {
-            "n": 341,
+            "n": 338,
             "k": 222,
-            "rate": 65.1,
+            "rate": 65.7,
             "ci": [
-                59.9,
-                70
+                60.5,
+                70.5
             ],
             "level": "rank",
-            "fill_share": 27,
+            "fill_share": 26,
             "top_carriers": {
-                "mobile": 159,
-                "telecom": 130,
+                "mobile": 156,
+                "telecom": 129,
                 "unicom": 48
             },
-            "delta": 0.7,
+            "delta": 2.4,
             "delta_sig": false
         },
         "340000": {
-            "n": 116,
-            "k": 69,
-            "rate": 59.5,
+            "n": 115,
+            "k": 67,
+            "rate": 58.3,
             "ci": [
-                50.4,
-                68
+                49.1,
+                66.9
             ],
             "level": "sufficient",
-            "fill_share": 44,
+            "fill_share": 42,
             "top_carriers": {
                 "telecom": 47,
-                "mobile": 35,
-                "unicom": 31
+                "mobile": 36,
+                "unicom": 29
             },
             "delta": null
         },
         "350000": {
-            "n": 106,
-            "k": 66,
-            "rate": 62.3,
+            "n": 103,
+            "k": 65,
+            "rate": 63.1,
             "ci": [
-                52.8,
-                70.9
+                53.5,
+                71.8
             ],
             "level": "sufficient",
-            "fill_share": 43,
+            "fill_share": 45,
             "top_carriers": {
-                "mobile": 49,
-                "telecom": 45,
+                "telecom": 46,
+                "mobile": 45,
                 "unicom": 11
             },
-            "delta": 13.7,
+            "delta": 14.1,
             "delta_sig": true
         },
         "360000": {
-            "n": 115,
-            "k": 69,
-            "rate": 60,
+            "n": 123,
+            "k": 76,
+            "rate": 61.8,
             "ci": [
-                50.9,
-                68.5
+                53,
+                69.9
             ],
             "level": "sufficient",
-            "fill_share": 54,
+            "fill_share": 52,
             "top_carriers": {
-                "telecom": 62,
-                "mobile": 34,
+                "telecom": 69,
+                "mobile": 35,
                 "unicom": 19
             },
             "delta": null
         },
         "370000": {
-            "n": 322,
-            "k": 225,
-            "rate": 69.9,
+            "n": 320,
+            "k": 224,
+            "rate": 70,
             "ci": [
-                64.7,
-                74.6
+                64.8,
+                74.8
             ],
             "level": "rank",
-            "fill_share": 22,
+            "fill_share": 21,
             "top_carriers": {
                 "mobile": 160,
-                "unicom": 101,
-                "telecom": 59
+                "unicom": 100,
+                "telecom": 58
             },
-            "delta": 2,
+            "delta": 2.4,
             "delta_sig": false
         },
         "410000": {
-            "n": 239,
-            "k": 171,
-            "rate": 71.5,
+            "n": 252,
+            "k": 182,
+            "rate": 72.2,
             "ci": [
-                65.5,
-                76.9
+                66.4,
+                77.4
             ],
             "level": "sufficient",
             "fill_share": 69,
             "top_carriers": {
-                "mobile": 121,
-                "unicom": 61,
-                "telecom": 52
+                "mobile": 128,
+                "unicom": 65,
+                "telecom": 54
             },
-            "delta": 1.3,
+            "delta": 1.8,
             "delta_sig": false
         },
         "420000": {
-            "n": 235,
-            "k": 167,
-            "rate": 71.1,
+            "n": 236,
+            "k": 168,
+            "rate": 71.2,
             "ci": [
-                65,
-                76.5
+                65.1,
+                76.6
             ],
             "level": "sufficient",
-            "fill_share": 30,
+            "fill_share": 29,
             "top_carriers": {
-                "telecom": 104,
-                "mobile": 101,
+                "telecom": 103,
+                "mobile": 103,
                 "unicom": 27
             },
-            "delta": 13.4,
+            "delta": 13.5,
             "delta_sig": true
         },
         "430000": {
-            "n": 166,
-            "k": 117,
-            "rate": 70.5,
+            "n": 167,
+            "k": 120,
+            "rate": 71.9,
             "ci": [
-                63.1,
-                76.9
+                64.6,
+                78.1
             ],
             "level": "sufficient",
-            "fill_share": 54,
+            "fill_share": 52,
             "top_carriers": {
-                "mobile": 92,
-                "telecom": 54,
+                "mobile": 94,
+                "telecom": 53,
                 "unicom": 20
             },
-            "delta": 9.1,
-            "delta_sig": false
+            "delta": 12.1,
+            "delta_sig": true
         },
         "440000": {
-            "n": 1305,
-            "k": 1009,
-            "rate": 77.3,
+            "n": 1329,
+            "k": 1028,
+            "rate": 77.4,
             "ci": [
                 75,
                 79.5
@@ -437,29 +436,29 @@
             "level": "rank",
             "fill_share": 57,
             "top_carriers": {
-                "mobile": 828,
-                "telecom": 335,
-                "unicom": 134
+                "mobile": 837,
+                "telecom": 341,
+                "unicom": 142
             },
-            "delta": 2.8,
+            "delta": 2.9,
             "delta_sig": false
         },
         "450000": {
-            "n": 116,
-            "k": 68,
-            "rate": 58.6,
+            "n": 117,
+            "k": 69,
+            "rate": 59,
             "ci": [
-                49.5,
-                67.2
+                49.9,
+                67.5
             ],
             "level": "sufficient",
             "fill_share": 48,
             "top_carriers": {
-                "telecom": 60,
+                "telecom": 61,
                 "mobile": 34,
                 "unicom": 21
             },
-            "delta": 13.4,
+            "delta": 13.9,
             "delta_sig": true
         },
         "460000": {
@@ -477,67 +476,70 @@
             "delta": null
         },
         "500000": {
-            "n": 116,
+            "n": 117,
             "k": 82,
-            "rate": 70.7,
+            "rate": 70.1,
             "ci": [
-                61.8,
-                78.2
+                61.3,
+                77.6
             ],
             "level": "sufficient",
-            "fill_share": 53,
+            "fill_share": 52,
             "top_carriers": {
                 "telecom": 50,
-                "unicom": 47,
-                "mobile": 17
+                "unicom": 46,
+                "mobile": 19
             },
             "delta": null
         },
         "510000": {
-            "n": 308,
-            "k": 222,
-            "rate": 72.1,
+            "n": 309,
+            "k": 224,
+            "rate": 72.5,
             "ci": [
-                66.8,
-                76.8
+                67.3,
+                77.2
             ],
             "level": "rank",
             "fill_share": 26,
             "top_carriers": {
                 "telecom": 172,
-                "mobile": 88,
-                "unicom": 47
+                "mobile": 91,
+                "unicom": 45
             },
-            "delta": 15.4,
+            "delta": 15.2,
             "delta_sig": true
         },
         "520000": {
-            "n": 28,
-            "k": 18,
-            "rate": null,
-            "ci": null,
-            "level": "insufficient",
-            "fill_share": 57,
+            "n": 32,
+            "k": 19,
+            "rate": 59.4,
+            "ci": [
+                42.3,
+                74.5
+            ],
+            "level": "limited",
+            "fill_share": 63,
             "top_carriers": {
-                "telecom": 17,
-                "unicom": 5,
-                "mobile": 5
+                "telecom": 18,
+                "mobile": 7,
+                "unicom": 6
             },
             "delta": null
         },
         "530000": {
-            "n": 78,
-            "k": 40,
-            "rate": 51.3,
+            "n": 84,
+            "k": 41,
+            "rate": 48.8,
             "ci": [
-                40.4,
-                62.1
+                38.4,
+                59.3
             ],
             "level": "limited",
-            "fill_share": 71,
+            "fill_share": 70,
             "top_carriers": {
-                "telecom": 38,
-                "mobile": 32,
+                "telecom": 40,
+                "mobile": 36,
                 "unicom": 8
             },
             "delta": null
@@ -555,19 +557,19 @@
             "delta": null
         },
         "610000": {
-            "n": 141,
-            "k": 88,
-            "rate": 62.4,
+            "n": 145,
+            "k": 93,
+            "rate": 64.1,
             "ci": [
-                54.2,
-                70
+                56.1,
+                71.5
             ],
             "level": "sufficient",
             "fill_share": 41,
             "top_carriers": {
-                "telecom": 109,
-                "mobile": 17,
-                "unicom": 15
+                "telecom": 116,
+                "unicom": 15,
+                "mobile": 13
             },
             "delta": null
         },
@@ -629,21 +631,21 @@
     },
     "carriers": {
         "telecom": {
-            "n": 2501,
-            "k": 1768,
-            "rate": 70.7,
+            "n": 2491,
+            "k": 1758,
+            "rate": 70.6,
             "ci": [
-                68.9,
-                72.4
+                68.8,
+                72.3
             ],
             "level": "rank",
             "preferred": {
-                "n": 1729,
-                "k": 1417,
-                "rate": 82,
+                "n": 1723,
+                "k": 1411,
+                "rate": 81.9,
                 "ci": [
-                    80.1,
-                    83.7
+                    80,
+                    83.6
                 ],
                 "level": "rank"
             },
@@ -651,23 +653,23 @@
                 {
                     "asn": 4134,
                     "org": "Chinanet",
-                    "n": 2200,
-                    "k": 1581,
-                    "rate": 71.9,
+                    "n": 2193,
+                    "k": 1573,
+                    "rate": 71.7,
                     "ci": [
-                        69.9,
-                        73.7
+                        69.8,
+                        73.6
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 4812,
                     "org": "China Telecom (Group)",
-                    "n": 73,
-                    "k": 33,
-                    "rate": 45.2,
+                    "n": 71,
+                    "k": 32,
+                    "rate": 45.1,
                     "ci": [
-                        34.3,
+                        34,
                         56.6
                     ],
                     "level": "limited"
@@ -687,11 +689,11 @@
                 {
                     "asn": 134774,
                     "org": "CHINANET Guangdong province Shenzhen MAN network",
-                    "n": 38,
-                    "k": 38,
+                    "n": 40,
+                    "k": 40,
                     "rate": 100,
                     "ci": [
-                        90.8,
+                        91.2,
                         100
                     ],
                     "level": "limited"
@@ -699,7 +701,7 @@
                 {
                     "asn": 140292,
                     "org": "CHINATELECOM Jiangsu province Suzhou 5G network",
-                    "n": 22,
+                    "n": 21,
                     "k": 9,
                     "rate": null,
                     "ci": null,
@@ -708,33 +710,33 @@
                 {
                     "asn": 140486,
                     "org": "CHINATELECOM ZHEJIANG province JINHUA 5GC network",
-                    "n": 12,
-                    "k": 11,
+                    "n": 10,
+                    "k": 9,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
                 }
             ],
             "asn_count": 31,
-            "delta": 2.4,
+            "delta": 2.1,
             "delta_sig": false
         },
         "mobile": {
-            "n": 2463,
-            "k": 1868,
-            "rate": 75.8,
+            "n": 2482,
+            "k": 1879,
+            "rate": 75.7,
             "ci": [
-                74.1,
-                77.5
+                74,
+                77.4
             ],
             "level": "rank",
             "preferred": {
-                "n": 1826,
-                "k": 1474,
-                "rate": 80.7,
+                "n": 1839,
+                "k": 1491,
+                "rate": 81.1,
                 "ci": [
-                    78.8,
-                    82.5
+                    79.2,
+                    82.8
                 ],
                 "level": "rank"
             },
@@ -742,11 +744,11 @@
                 {
                     "asn": 9808,
                     "org": "China Mobile Communications Group Co., Ltd.",
-                    "n": 1125,
-                    "k": 864,
+                    "n": 1135,
+                    "k": 872,
                     "rate": 76.8,
                     "ci": [
-                        74.2,
+                        74.3,
                         79.2
                     ],
                     "level": "rank"
@@ -754,24 +756,24 @@
                 {
                     "asn": 56046,
                     "org": "China Mobile communications corporation",
-                    "n": 270,
-                    "k": 208,
-                    "rate": 77,
+                    "n": 271,
+                    "k": 205,
+                    "rate": 75.6,
                     "ci": [
-                        71.7,
-                        81.7
+                        70.2,
+                        80.4
                     ],
                     "level": "sufficient"
                 },
                 {
                     "asn": 56041,
                     "org": "China Mobile communications corporation",
-                    "n": 183,
+                    "n": 180,
                     "k": 129,
-                    "rate": 70.5,
+                    "rate": 71.7,
                     "ci": [
-                        63.5,
-                        76.6
+                        64.7,
+                        77.7
                     ],
                     "level": "sufficient"
                 },
@@ -779,59 +781,59 @@
                     "asn": 24444,
                     "org": "Shandong Mobile Communication Company Limited",
                     "n": 160,
-                    "k": 119,
-                    "rate": 74.4,
+                    "k": 118,
+                    "rate": 73.8,
                     "ci": [
-                        67.1,
-                        80.5
+                        66.4,
+                        80
                     ],
                     "level": "sufficient"
                 },
                 {
                     "asn": 24445,
                     "org": "Henan Mobile Communications Co.,Ltd",
-                    "n": 123,
-                    "k": 94,
-                    "rate": 76.4,
+                    "n": 130,
+                    "k": 100,
+                    "rate": 76.9,
                     "ci": [
-                        68.2,
-                        83.1
+                        69,
+                        83.3
                     ],
                     "level": "sufficient"
                 },
                 {
-                    "asn": 56040,
+                    "asn": 56047,
                     "org": "China Mobile communications corporation",
                     "n": 95,
-                    "k": 68,
-                    "rate": 71.6,
+                    "k": 74,
+                    "rate": 77.9,
                     "ci": [
-                        61.8,
-                        79.7
+                        68.6,
+                        85.1
                     ],
                     "level": "limited"
                 }
             ],
             "asn_count": 16,
-            "delta": 1.2,
+            "delta": 0.9,
             "delta_sig": false
         },
         "unicom": {
-            "n": 1460,
-            "k": 1107,
-            "rate": 75.8,
+            "n": 1449,
+            "k": 1095,
+            "rate": 75.6,
             "ci": [
-                73.6,
-                77.9
+                73.3,
+                77.7
             ],
             "level": "rank",
             "preferred": {
-                "n": 869,
-                "k": 670,
-                "rate": 77.1,
+                "n": 850,
+                "k": 658,
+                "rate": 77.4,
                 "ci": [
-                    74.2,
-                    79.8
+                    74.5,
+                    80.1
                 ],
                 "level": "rank"
             },
@@ -839,75 +841,75 @@
                 {
                     "asn": 4837,
                     "org": "CHINA UNICOM China169 Backbone",
-                    "n": 1137,
-                    "k": 865,
-                    "rate": 76.1,
+                    "n": 1125,
+                    "k": 854,
+                    "rate": 75.9,
                     "ci": [
-                        73.5,
-                        78.5
+                        73.3,
+                        78.3
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 17816,
                     "org": "China Unicom IP network China169 Guangdong province",
-                    "n": 98,
-                    "k": 75,
-                    "rate": 76.5,
+                    "n": 106,
+                    "k": 81,
+                    "rate": 76.4,
                     "ci": [
-                        67.2,
-                        83.8
+                        67.5,
+                        83.5
                     ],
-                    "level": "limited"
+                    "level": "sufficient"
                 },
                 {
                     "asn": 4808,
                     "org": "China Unicom Beijing Province Network",
-                    "n": 90,
-                    "k": 62,
-                    "rate": 68.9,
+                    "n": 88,
+                    "k": 60,
+                    "rate": 68.2,
                     "ci": [
-                        58.7,
-                        77.5
+                        57.9,
+                        77
                     ],
                     "level": "limited"
                 },
                 {
                     "asn": 17622,
                     "org": "China Unicom Guangzhou network",
-                    "n": 43,
-                    "k": 37,
-                    "rate": 86,
+                    "n": 42,
+                    "k": 36,
+                    "rate": 85.7,
                     "ci": [
-                        72.7,
-                        93.4
+                        72.2,
+                        93.3
                     ],
                     "level": "limited"
                 },
                 {
                     "asn": 17621,
                     "org": "China Unicom Shanghai network",
-                    "n": 42,
-                    "k": 28,
-                    "rate": 66.7,
+                    "n": 40,
+                    "k": 26,
+                    "rate": 65,
                     "ci": [
-                        51.6,
-                        79
+                        49.5,
+                        77.9
                     ],
                     "level": "limited"
                 },
                 {
-                    "asn": 140726,
-                    "org": "UNICOM AnHui province network",
-                    "n": 19,
-                    "k": 18,
+                    "asn": 17623,
+                    "org": "China Unicom Shenzen network",
+                    "n": 18,
+                    "k": 13,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
                 }
             ],
             "asn_count": 11,
-            "delta": -2.1,
+            "delta": -2.5,
             "delta_sig": false
         },
         "cbn": {
@@ -940,20 +942,20 @@
         },
         "cernet": {
             "n": 87,
-            "k": 59,
-            "rate": 67.8,
+            "k": 60,
+            "rate": 69,
             "ci": [
-                57.4,
-                76.7
+                58.6,
+                77.7
             ],
             "level": "limited",
             "preferred": {
-                "n": 58,
+                "n": 59,
                 "k": 43,
-                "rate": 74.1,
+                "rate": 72.9,
                 "ci": [
-                    61.6,
-                    83.7
+                    60.4,
+                    82.6
                 ],
                 "level": "limited"
             },
@@ -961,12 +963,12 @@
                 {
                     "asn": 4538,
                     "org": "China Education and Research Network Center",
-                    "n": 39,
+                    "n": 38,
                     "k": 12,
-                    "rate": 30.8,
+                    "rate": 31.6,
                     "ci": [
-                        18.6,
-                        46.4
+                        19.1,
+                        47.5
                     ],
                     "level": "limited"
                 },
@@ -1016,22 +1018,22 @@
                     "level": "insufficient"
                 }
             ],
-            "asn_count": 23,
+            "asn_count": 22,
             "delta": null,
             "delta_sig": false
         },
         "other": {
-            "n": 39,
-            "k": 11,
-            "rate": 28.2,
+            "n": 36,
+            "k": 9,
+            "rate": 25,
             "ci": [
-                16.5,
-                43.8
+                13.8,
+                41.1
             ],
             "level": "limited",
             "preferred": {
-                "n": 11,
-                "k": 6,
+                "n": 9,
+                "k": 4,
                 "rate": null,
                 "ci": null,
                 "level": "insufficient"
@@ -1040,8 +1042,8 @@
                 {
                     "asn": 4847,
                     "org": "China Networks Inter-Exchange",
-                    "n": 18,
-                    "k": 6,
+                    "n": 15,
+                    "k": 4,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
@@ -1049,7 +1051,7 @@
                 {
                     "asn": 55960,
                     "org": "Beijing Guanghuan Xinwang Digital",
-                    "n": 14,
+                    "n": 13,
                     "k": 0,
                     "rate": null,
                     "ci": null,
@@ -1083,71 +1085,71 @@
                     "level": "insufficient"
                 },
                 {
-                    "asn": 24139,
-                    "org": "Huashu media&Network Limited",
+                    "asn": 146817,
+                    "org": "Hubei Feixun Network Co., Ltd",
                     "n": 1,
-                    "k": 1,
+                    "k": 0,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
                 }
             ],
-            "asn_count": 8,
+            "asn_count": 9,
             "delta": null,
             "delta_sig": false
         }
     },
     "countries": {
         "CN": {
-            "n": 6551,
-            "k": 4813,
-            "rate": 73.5,
+            "n": 6546,
+            "k": 4801,
+            "rate": 73.3,
             "ci": [
-                72.4,
-                74.5
+                72.3,
+                74.4
             ],
             "level": "rank"
         },
         "HK": {
             "n": 62,
-            "k": 31,
-            "rate": 50,
+            "k": 29,
+            "rate": 46.8,
             "ci": [
-                37.9,
-                62.1
+                34.9,
+                59
             ],
             "level": "limited"
         },
         "US": {
-            "n": 51,
+            "n": 49,
             "k": 37,
-            "rate": 72.5,
+            "rate": 75.5,
             "ci": [
-                59.1,
-                82.9
+                61.9,
+                85.4
             ],
             "level": "limited"
         },
         "TW": {
-            "n": 38,
-            "k": 20,
-            "rate": 52.6,
+            "n": 39,
+            "k": 21,
+            "rate": 53.8,
             "ci": [
-                37.3,
-                67.5
+                38.6,
+                68.4
             ],
             "level": "limited"
         },
         "JP": {
-            "n": 21,
+            "n": 20,
             "k": 9,
             "rate": null,
             "ci": null,
             "level": "insufficient"
         },
         "SG": {
-            "n": 19,
-            "k": 13,
+            "n": 20,
+            "k": 14,
             "rate": null,
             "ci": null,
             "level": "insufficient"
@@ -1160,15 +1162,8 @@
             "level": "insufficient"
         },
         "GB": {
-            "n": 6,
+            "n": 5,
             "k": 3,
-            "rate": null,
-            "ci": null,
-            "level": "insufficient"
-        },
-        "MO": {
-            "n": 4,
-            "k": 1,
             "rate": null,
             "ci": null,
             "level": "insufficient"
@@ -1183,6 +1178,20 @@
         "MY": {
             "n": 4,
             "k": 3,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "MO": {
+            "n": 3,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "DE": {
+            "n": 3,
+            "k": 2,
             "rate": null,
             "ci": null,
             "level": "insufficient"
@@ -1222,13 +1231,6 @@
             "ci": null,
             "level": "insufficient"
         },
-        "AU": {
-            "n": 2,
-            "k": 1,
-            "rate": null,
-            "ci": null,
-            "level": "insufficient"
-        },
         "BD": {
             "n": 2,
             "k": 0,
@@ -1236,7 +1238,7 @@
             "ci": null,
             "level": "insufficient"
         },
-        "DE": {
+        "IN": {
             "n": 2,
             "k": 1,
             "rate": null,
@@ -1278,8 +1280,29 @@
             "ci": null,
             "level": "insufficient"
         },
+        "TH": {
+            "n": 2,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
         "TZ": {
             "n": 2,
+            "k": 0,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "AE": {
+            "n": 1,
+            "k": 1,
+            "rate": null,
+            "ci": null,
+            "level": "insufficient"
+        },
+        "AU": {
+            "n": 1,
             "k": 0,
             "rate": null,
             "ci": null,
@@ -1341,13 +1364,6 @@
             "ci": null,
             "level": "insufficient"
         },
-        "IN": {
-            "n": 1,
-            "k": 0,
-            "rate": null,
-            "ci": null,
-            "level": "insufficient"
-        },
         "NO": {
             "n": 1,
             "k": 0,
@@ -1356,13 +1372,6 @@
             "level": "insufficient"
         },
         "PY": {
-            "n": 1,
-            "k": 1,
-            "rate": null,
-            "ci": null,
-            "level": "insufficient"
-        },
-        "TH": {
             "n": 1,
             "k": 1,
             "rate": null,
@@ -1378,32 +1387,32 @@
         }
     },
     "proxy": {
-        "n": 883,
-        "k": 623,
-        "rate": 70.6,
+        "n": 871,
+        "k": 612,
+        "rate": 70.3,
         "ci": [
-            67.5,
-            73.5
+            67.1,
+            73.2
         ],
         "level": "rank",
-        "share": 11.5,
+        "share": 11.3,
         "top_orgs": {
-            "Amazon.com, Inc.": 203,
-            "IT7 Networks Inc": 52,
-            "Akari Networks": 41,
-            "IKUUU NETWORK LTD": 41,
-            "G-Core Labs S.A.": 31,
-            "Cloudflare, Inc.": 29,
-            "FDCservers.net": 29,
+            "Amazon.com, Inc.": 193,
+            "IT7 Networks Inc": 51,
+            "Akari Networks": 44,
+            "IKUUU NETWORK LTD": 39,
+            "FDCservers.net": 31,
+            "Cloudflare, Inc.": 30,
+            "G-Core Labs S.A.": 30,
             "Tencent Building, Kejizhongyi Avenue": 28
         },
         "top_egress": {
-            "US": 254,
-            "JP": 233,
-            "HK": 157,
-            "SG": 123,
+            "US": 249,
+            "JP": 227,
+            "HK": 153,
+            "SG": 125,
             "CN": 46,
-            "TW": 23
+            "TW": 21
         }
     },
     "cleaned": {
@@ -1919,10 +1928,10 @@
                 "preferred": 23.25,
                 "samples": 371708
             },
-            "56040": {
-                "capable": 38.52,
-                "preferred": 33.04,
-                "samples": 528156
+            "56047": {
+                "capable": 32.45,
+                "preferred": 26.75,
+                "samples": 241217
             },
             "4837": {
                 "capable": 22.64,
@@ -1949,10 +1958,10 @@
                 "preferred": 16.94,
                 "samples": 199193
             },
-            "140726": {
-                "capable": 29.69,
-                "preferred": 21.46,
-                "samples": 24925
+            "17623": {
+                "capable": 13.57,
+                "preferred": 9.43,
+                "samples": 91233
             },
             "9812": {
                 "capable": 1.23,
@@ -1989,30 +1998,30 @@
                 "preferred": 0,
                 "samples": 7
             },
-            "24139": {
-                "capable": 4.05,
-                "preferred": 0.52,
-                "samples": 765
+            "146817": {
+                "capable": 0,
+                "preferred": 0,
+                "samples": 29
             }
         }
     },
     "carriers_90d": {
         "telecom": {
-            "n": 10639,
-            "k": 7281,
+            "n": 10581,
+            "k": 7242,
             "rate": 68.4,
             "ci": [
-                67.5,
+                67.6,
                 69.3
             ],
             "level": "rank",
             "preferred": {
-                "n": 7125,
-                "k": 5923,
-                "rate": 83.1,
+                "n": 7087,
+                "k": 5883,
+                "rate": 83,
                 "ci": [
-                    82.2,
-                    84
+                    82.1,
+                    83.9
                 ],
                 "level": "rank"
             },
@@ -2020,8 +2029,8 @@
                 {
                     "asn": 4134,
                     "org": "Chinanet",
-                    "n": 9212,
-                    "k": 6392,
+                    "n": 9161,
+                    "k": 6357,
                     "rate": 69.4,
                     "ci": [
                         68.4,
@@ -2032,12 +2041,12 @@
                 {
                     "asn": 4812,
                     "org": "China Telecom (Group)",
-                    "n": 311,
+                    "n": 309,
                     "k": 167,
-                    "rate": 53.7,
+                    "rate": 54,
                     "ci": [
-                        48.1,
-                        59.2
+                        48.5,
+                        59.5
                     ],
                     "level": "rank"
                 },
@@ -2056,11 +2065,11 @@
                 {
                     "asn": 134774,
                     "org": "CHINANET Guangdong province Shenzhen MAN network",
-                    "n": 183,
-                    "k": 179,
+                    "n": 179,
+                    "k": 175,
                     "rate": 97.8,
                     "ci": [
-                        94.5,
+                        94.4,
                         99.1
                     ],
                     "level": "sufficient"
@@ -2068,12 +2077,12 @@
                 {
                     "asn": 140292,
                     "org": "CHINATELECOM Jiangsu province Suzhou 5G network",
-                    "n": 135,
+                    "n": 134,
                     "k": 79,
-                    "rate": 58.5,
+                    "rate": 59,
                     "ci": [
-                        50.1,
-                        66.5
+                        50.5,
+                        66.9
                     ],
                     "level": "sufficient"
                 },
@@ -2081,11 +2090,11 @@
                     "asn": 131285,
                     "org": "CHINATELECOM Hubei province Shengji 5G network",
                     "n": 76,
-                    "k": 58,
-                    "rate": 76.3,
+                    "k": 59,
+                    "rate": 77.6,
                     "ci": [
-                        65.6,
-                        84.5
+                        67.1,
+                        85.5
                     ],
                     "level": "limited"
                 }
@@ -2093,21 +2102,21 @@
             "asn_count": 45
         },
         "mobile": {
-            "n": 10550,
-            "k": 7868,
-            "rate": 74.6,
+            "n": 10506,
+            "k": 7823,
+            "rate": 74.5,
             "ci": [
-                73.7,
-                75.4
+                73.6,
+                75.3
             ],
             "level": "rank",
             "preferred": {
-                "n": 7621,
-                "k": 6150,
-                "rate": 80.7,
+                "n": 7575,
+                "k": 6109,
+                "rate": 80.6,
                 "ci": [
-                    79.8,
-                    81.6
+                    79.7,
+                    81.5
                 ],
                 "level": "rank"
             },
@@ -2115,60 +2124,60 @@
                 {
                     "asn": 9808,
                     "org": "China Mobile Communications Group Co., Ltd.",
-                    "n": 5062,
-                    "k": 3739,
-                    "rate": 73.9,
+                    "n": 5051,
+                    "k": 3721,
+                    "rate": 73.7,
                     "ci": [
-                        72.6,
-                        75.1
+                        72.4,
+                        74.9
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 56046,
                     "org": "China Mobile communications corporation",
-                    "n": 966,
-                    "k": 727,
-                    "rate": 75.3,
+                    "n": 961,
+                    "k": 721,
+                    "rate": 75,
                     "ci": [
-                        72.4,
-                        77.9
+                        72.2,
+                        77.7
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 56041,
                     "org": "China Mobile communications corporation",
-                    "n": 725,
-                    "k": 528,
-                    "rate": 72.8,
+                    "n": 715,
+                    "k": 519,
+                    "rate": 72.6,
                     "ci": [
-                        69.5,
-                        75.9
+                        69.2,
+                        75.7
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 24445,
                     "org": "Henan Mobile Communications Co.,Ltd",
-                    "n": 674,
-                    "k": 520,
-                    "rate": 77.2,
+                    "n": 670,
+                    "k": 518,
+                    "rate": 77.3,
                     "ci": [
-                        73.8,
-                        80.2
+                        74,
+                        80.3
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 24444,
                     "org": "Shandong Mobile Communication Company Limited",
-                    "n": 492,
-                    "k": 367,
-                    "rate": 74.6,
+                    "n": 489,
+                    "k": 363,
+                    "rate": 74.2,
                     "ci": [
-                        70.6,
-                        78.2
+                        70.2,
+                        77.9
                     ],
                     "level": "rank"
                 },
@@ -2188,8 +2197,8 @@
             "asn_count": 18
         },
         "unicom": {
-            "n": 5943,
-            "k": 4427,
+            "n": 5879,
+            "k": 4382,
             "rate": 74.5,
             "ci": [
                 73.4,
@@ -2197,8 +2206,8 @@
             ],
             "level": "rank",
             "preferred": {
-                "n": 3643,
-                "k": 2884,
+                "n": 3586,
+                "k": 2840,
                 "rate": 79.2,
                 "ci": [
                     77.8,
@@ -2210,23 +2219,23 @@
                 {
                     "asn": 4837,
                     "org": "CHINA UNICOM China169 Backbone",
-                    "n": 4409,
-                    "k": 3268,
-                    "rate": 74.1,
+                    "n": 4357,
+                    "k": 3236,
+                    "rate": 74.3,
                     "ci": [
-                        72.8,
-                        75.4
+                        73,
+                        75.5
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 17816,
                     "org": "China Unicom IP network China169 Guangdong province",
-                    "n": 480,
-                    "k": 372,
+                    "n": 484,
+                    "k": 375,
                     "rate": 77.5,
                     "ci": [
-                        73.6,
+                        73.5,
                         81
                     ],
                     "level": "rank"
@@ -2234,35 +2243,35 @@
                 {
                     "asn": 4808,
                     "org": "China Unicom Beijing Province Network",
-                    "n": 313,
-                    "k": 224,
-                    "rate": 71.6,
+                    "n": 312,
+                    "k": 222,
+                    "rate": 71.2,
                     "ci": [
-                        66.3,
-                        76.3
+                        65.9,
+                        75.9
                     ],
                     "level": "rank"
                 },
                 {
                     "asn": 17621,
                     "org": "China Unicom Shanghai network",
-                    "n": 229,
-                    "k": 159,
-                    "rate": 69.4,
+                    "n": 224,
+                    "k": 154,
+                    "rate": 68.8,
                     "ci": [
-                        63.2,
-                        75
+                        62.4,
+                        74.5
                     ],
                     "level": "sufficient"
                 },
                 {
                     "asn": 17622,
                     "org": "China Unicom Guangzhou network",
-                    "n": 218,
-                    "k": 178,
-                    "rate": 81.7,
+                    "n": 211,
+                    "k": 172,
+                    "rate": 81.5,
                     "ci": [
-                        76,
+                        75.7,
                         86.2
                     ],
                     "level": "sufficient"
@@ -2271,11 +2280,11 @@
                     "asn": 17623,
                     "org": "China Unicom Shenzen network",
                     "n": 129,
-                    "k": 98,
-                    "rate": 76,
+                    "k": 97,
+                    "rate": 75.2,
                     "ci": [
-                        67.9,
-                        82.5
+                        67.1,
+                        81.8
                     ],
                     "level": "sufficient"
                 }
@@ -2327,21 +2336,21 @@
             "asn_count": 3
         },
         "cernet": {
-            "n": 467,
-            "k": 338,
+            "n": 468,
+            "k": 339,
             "rate": 72.4,
             "ci": [
                 68.2,
-                76.2
+                76.3
             ],
             "level": "rank",
             "preferred": {
-                "n": 336,
+                "n": 337,
                 "k": 265,
-                "rate": 78.9,
+                "rate": 78.6,
                 "ci": [
-                    74.2,
-                    82.9
+                    73.9,
+                    82.7
                 ],
                 "level": "rank"
             },
@@ -2361,8 +2370,8 @@
                 {
                     "asn": 24357,
                     "org": "CERNET2 IX at South China University of Technology",
-                    "n": 25,
-                    "k": 25,
+                    "n": 26,
+                    "k": 26,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
@@ -2397,8 +2406,8 @@
                 {
                     "asn": 23910,
                     "org": "China Next Generation Internet CERNET2",
-                    "n": 15,
-                    "k": 15,
+                    "n": 14,
+                    "k": 14,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
@@ -2407,21 +2416,21 @@
             "asn_count": 29
         },
         "other": {
-            "n": 211,
-            "k": 87,
-            "rate": 41.2,
+            "n": 208,
+            "k": 84,
+            "rate": 40.4,
             "ci": [
-                34.8,
-                48
+                33.9,
+                47.2
             ],
             "level": "sufficient",
             "preferred": {
-                "n": 83,
-                "k": 52,
-                "rate": 62.7,
+                "n": 80,
+                "k": 49,
+                "rate": 61.3,
                 "ci": [
-                    51.9,
-                    72.3
+                    50.3,
+                    71.2
                 ],
                 "level": "limited"
             },
@@ -2429,12 +2438,12 @@
                 {
                     "asn": 4847,
                     "org": "China Networks Inter-Exchange",
-                    "n": 112,
+                    "n": 111,
                     "k": 49,
-                    "rate": 43.8,
+                    "rate": 44.1,
                     "ci": [
-                        34.9,
-                        53
+                        35.3,
+                        53.4
                     ],
                     "level": "sufficient"
                 },
@@ -2465,8 +2474,8 @@
                 {
                     "asn": 137691,
                     "org": "Heilongjiang Province, P.R.China.",
-                    "n": 11,
-                    "k": 11,
+                    "n": 10,
+                    "k": 10,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
@@ -2474,8 +2483,8 @@
                 {
                     "asn": 24139,
                     "org": "Huashu media&Network Limited",
-                    "n": 7,
-                    "k": 6,
+                    "n": 5,
+                    "k": 4,
                     "rate": null,
                     "ci": null,
                     "level": "insufficient"
@@ -2494,14 +2503,6 @@
         }
     },
     "trend_daily": [
-        {
-            "d": "2026-08-21",
-            "cn_n": 410,
-            "cn": 72.7,
-            "gl_n": 427,
-            "gl": 71.4,
-            "cleaned": false
-        },
         {
             "d": "2026-08-22",
             "cn_n": 465,
@@ -3452,6 +3453,14 @@
             "cn": 73.2,
             "gl_n": 173,
             "gl": 72.8,
+            "cleaned": false
+        },
+        {
+            "d": "2026-12-19",
+            "cn_n": 200,
+            "cn": 71,
+            "gl_n": 210,
+            "gl": 71,
             "cleaned": false
         }
     ]
