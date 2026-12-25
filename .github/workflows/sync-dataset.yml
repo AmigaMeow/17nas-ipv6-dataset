@@ -65,7 +65,9 @@ jobs:
           ap = s.get("apnic", {})
           ap_w = ap.get("world", {}).get("capable", "—")
           ap_cn = ap.get("countries", {}).get("CN", {}).get("capable", "—")
+          ap_jp = ap.get("countries", {}).get("JP", {}).get("capable", "—")
           ap_dt = ap.get("data_date", "—")
+          ap_upd = ap.get("source_updated_at") or ap.get("fetched_at") or "—"
           gen = s.get("generated_at", "")[:10]
 
           live_block = f"""<!-- LIVE_STATS_START -->
@@ -77,7 +79,7 @@ jobs:
             - China Mobile: **{c['mobile']['rate']}%** (30d, n={c['mobile']['n']:,}) / **{c90.get('mobile',{}).get('rate','—')}%** (90d)
             - China Telecom: **{c['telecom']['rate']}%** (30d, n={c['telecom']['n']:,}) / **{c90.get('telecom',{}).get('rate','—')}%** (90d)
             - CERNET (Education): **{c['cernet']['rate']}%** (30d, n={c['cernet']['n']:,}) / **{c90.get('cernet',{}).get('rate','—')}%** (90d)
-          - **APNIC Labs benchmark ({ap_dt}, 30d avg):** Worldwide **{ap_w}%** · China **{ap_cn}%**
+          - **APNIC Labs benchmark (`30.capable_pc`, data date {ap_dt}, source updated {ap_upd}):** Worldwide **{ap_w}%** · China **{ap_cn}%** · Japan **{ap_jp}%**
           - **Cloud / proxy / VPN egress (listed separately & excluded):** {s['proxy']['n']:,} samples ({s['proxy']['share']}%)
           <!-- LIVE_STATS_END -->"""
           live_block = "\n".join(line[10:] if line.startswith("          ") else line for line in live_block.splitlines())
