@@ -18,16 +18,16 @@ Open, daily-synced, privacy-preserving IPv6 reachability dataset combining **17N
 ## Latest Snapshot
 
 <!-- LIVE_STATS_START -->
-**Latest rolling 30-day snapshot (2026-12-26 UTC):**
-- **Chinese mainland reachability (access networks):** **74.4%** (95% Wilson CI 73.3–75.5%, n=6,245, daily per-network deduplicated)
-- **IPv6 preferred when reachable:** **80.8%** (n=4,314)
+**Latest rolling 30-day snapshot (2026-12-27 UTC):**
+- **Chinese mainland reachability (access networks):** **74.5%** (95% Wilson CI 73.4–75.6%, n=6,212, daily per-network deduplicated)
+- **IPv6 preferred when reachable:** **80.7%** (n=4,304)
 - **China ISPs (30d / 90d):**
-  - China Unicom: **76.2%** (30d, n=1,291) / **74.9%** (90d)
-  - China Mobile: **76.3%** (30d, n=2,316) / **74.8%** (90d)
-  - China Telecom: **72.5%** (30d, n=2,520) / **69%** (90d)
-  - CERNET (Education): **67.1%** (30d, n=82) / **73%** (90d)
-- **APNIC Labs benchmark (`30.capable_pc`, data date 2026-12-23, source updated 2026-12-26T06:00:48Z):** Worldwide **43.92%** · China **41.47%** · Japan **66.06%**
-- **Cloud / proxy / VPN egress (listed separately & excluded):** 804 samples (11%)
+  - China Unicom: **76.2%** (30d, n=1,264) / **75.1%** (90d)
+  - China Mobile: **76.7%** (30d, n=2,298) / **74.9%** (90d)
+  - China Telecom: **72.6%** (30d, n=2,531) / **69.1%** (90d)
+  - CERNET (Education): **67.5%** (30d, n=83) / **72.4%** (90d)
+- **APNIC Labs benchmark (`30.capable_pc`, data date 2026-12-24, source updated 2026-12-27T06:00:41Z):** Worldwide **44.26%** · China **43.24%** · Japan **66.16%**
+- **Cloud / proxy / VPN egress (listed separately & excluded):** 789 samples (10.9%)
 <!-- LIVE_STATS_END -->
 
 ---
