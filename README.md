@@ -18,16 +18,16 @@ Open, daily-synced, privacy-preserving IPv6 reachability dataset combining **17N
 ## Latest Snapshot
 
 <!-- LIVE_STATS_START -->
-**Latest rolling 30-day snapshot (2026-12-31 UTC):**
-- **Chinese mainland reachability (access networks):** **74.9%** (95% Wilson CI 73.7–76%, n=5,712, daily per-network deduplicated)
-- **IPv6 preferred when reachable:** **80.5%** (n=3,960)
+**Latest rolling 30-day snapshot (2027-01-01 UTC):**
+- **Chinese mainland reachability (access networks):** **75%** (95% Wilson CI 73.8–76.1%, n=5,643, daily per-network deduplicated)
+- **IPv6 preferred when reachable:** **80.8%** (n=3,908)
 - **China ISPs (30d / 90d):**
-  - China Unicom: **76.8%** (30d, n=1,084) / **75.5%** (90d)
-  - China Mobile: **76.6%** (30d, n=2,110) / **75.2%** (90d)
-  - China Telecom: **73.3%** (30d, n=2,408) / **69.4%** (90d)
-  - CERNET (Education): **67.1%** (30d, n=73) / **72%** (90d)
-- **APNIC Labs benchmark (`30.capable_pc`, data date 2026-12-28, source updated 2026-12-31T06:00:41Z):** Worldwide **45.47%** · China **49.49%** · Japan **66.44%**
-- **Cloud / proxy / VPN egress (listed separately & excluded):** 739 samples (11%)
+  - China Unicom: **76.8%** (30d, n=1,071) / **75.7%** (90d)
+  - China Mobile: **76.9%** (30d, n=2,076) / **75.4%** (90d)
+  - China Telecom: **73.3%** (30d, n=2,394) / **69.5%** (90d)
+  - CERNET (Education): **67.2%** (30d, n=67) / **72.8%** (90d)
+- **APNIC Labs benchmark (`30.capable_pc`, data date 2026-12-29, source updated 2027-01-01T06:00:43Z):** Worldwide **45.8%** · China **51.22%** · Japan **66.52%**
+- **Cloud / proxy / VPN egress (listed separately & excluded):** 718 samples (10.9%)
 <!-- LIVE_STATS_END -->
 
 ---
@@ -39,6 +39,7 @@ Completed calendar months are frozen automatically on the 1st of each following 
 <!-- MONTHLY_TABLE_START -->
 | Report Month | CN Mainland | 95% CI | Samples | Mobile | Unicom | Telecom | Files |
 | :--- | ---: | :---: | ---: | ---: | ---: | ---: | :--- |
+| [2026-12](https://17nas.com/en/ipv6-report/2026-12/) | **74.7%** | 73.6–75.8% | 5,882 | 76.7% | 76.5% | 73% | [JSON](data/monthly/2026-12/ipv6-report-2026-12.json) · [CSV](data/monthly/2026-12/ipv6-report-2026-12.csv) |
 | [2026-11](https://17nas.com/en/ipv6-report/2026-11/) | **73.8%** | 72.7–74.8% | 6,699 | 75.7% | 78.5% | 70.1% | [JSON](data/monthly/2026-11/ipv6-report-2026-11.json) · [CSV](data/monthly/2026-11/ipv6-report-2026-11.csv) |
 | [2026-10](https://17nas.com/en/ipv6-report/2026-10/) | **70.8%** | 70–71.5% | 12,899 | 73.9% | 73.1% | 66.8% | [JSON](data/monthly/2026-10/ipv6-report-2026-10.json) · [CSV](data/monthly/2026-10/ipv6-report-2026-10.csv) |
 | [2026-09](https://17nas.com/en/ipv6-report/2026-09/) | **70.7%** | 69.9–71.4% | 13,591 | 73.5% | 70.9% | 68.1% | [JSON](data/monthly/2026-09/ipv6-report-2026-09.json) · [CSV](data/monthly/2026-09/ipv6-report-2026-09.csv) |
